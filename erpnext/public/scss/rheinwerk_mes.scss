@@ -1,0 +1,175 @@
+/* Rheinwerk Chemie GmbH — MES Core theme
+   Modern industrial look: deep slate surfaces, cyan-teal accent, soft cards. */
+
+:root,
+[data-theme="light"] {
+	--rw-accent: #0e7490;
+	--rw-accent-dark: #155e75;
+	--rw-accent-light: #ecfeff;
+	--rw-slate: #0f172a;
+
+	--primary: var(--rw-accent);
+	--primary-color: var(--rw-accent);
+	--btn-primary: var(--rw-accent);
+	--sidebar-select-color: var(--rw-accent-light);
+	--scrollbar-thumb-color: #94a3b8;
+	--checkbox-color: var(--rw-accent);
+}
+
+/* Classic navbar (website / legacy desk): slate bar with teal accent line */
+.navbar {
+	background: linear-gradient(90deg, #0f172a 0%, #164e63 100%) !important;
+	border-bottom: 2px solid var(--rw-accent);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar #navbar-breadcrumbs a,
+.navbar .es-icon {
+	color: #e2e8f0 !important;
+	stroke: #e2e8f0;
+}
+
+.navbar .search-bar .form-control,
+.navbar #navbar-search {
+	background-color: rgba(255, 255, 255, 0.12);
+	color: #f1f5f9;
+}
+
+.navbar .search-bar .form-control::placeholder,
+.navbar #navbar-search::placeholder {
+	color: #cbd5e1;
+}
+
+/* Workspace dock (v17 desk left rail): industrial slate with teal accents */
+.workspace-dock {
+	background: linear-gradient(180deg, #0f172a 0%, #134e4a 140%);
+	border-right: 1px solid rgba(14, 116, 144, 0.35);
+}
+
+.workspace-dock .workspace-dock-divider {
+	background-color: rgba(148, 163, 184, 0.25);
+}
+
+.workspace-dock .es-icon,
+.workspace-dock svg {
+	stroke: #cbd5e1;
+	filter: none;
+}
+
+.workspace-dock .workspace-dock-item:hover,
+.workspace-dock .workspace-dock-shortcut:hover {
+	background-color: rgba(34, 211, 238, 0.14);
+	border-radius: 8px;
+}
+
+.workspace-dock .workspace-dock-item.active,
+.workspace-dock .workspace-dock-item.selected {
+	background-color: rgba(34, 211, 238, 0.2);
+	border-radius: 8px;
+}
+
+/* Desk sidebar: soft panel with teal highlight */
+.body-sidebar {
+	background-color: #f8fafc;
+	border-right: 1px solid #e2e8f0;
+}
+
+.body-sidebar .sidebar-item-container .item-anchor,
+.body-sidebar .desk-sidebar-item {
+	border-radius: 8px;
+}
+
+.body-sidebar .desk-sidebar-item.selected,
+.body-sidebar .sidebar-item-container.selected > .desk-sidebar-item {
+	background-color: var(--rw-accent-light);
+	color: var(--rw-accent-dark);
+	box-shadow: inset 3px 0 0 var(--rw-accent);
+}
+
+/* Page header: subtle underline in accent */
+.page-head {
+	border-bottom: 1px solid rgba(14, 116, 144, 0.25);
+}
+
+.page-head .title-text {
+	color: var(--rw-slate);
+	font-weight: 700;
+	letter-spacing: -0.01em;
+}
+
+/* Primary buttons */
+.btn-primary {
+	background-color: var(--rw-accent) !important;
+	border-color: var(--rw-accent) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+	background-color: var(--rw-accent-dark) !important;
+	border-color: var(--rw-accent-dark) !important;
+}
+
+/* Softer, elevated cards and form sections */
+.widget,
+.form-section,
+.page-form,
+.frappe-card {
+	border-radius: 10px;
+}
+
+.widget.dashboard-widget-box,
+.widget.shortcut-widget-box {
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+	transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.widget.shortcut-widget-box:hover {
+	box-shadow: 0 4px 14px rgba(14, 116, 144, 0.18);
+	transform: translateY(-1px);
+}
+
+/* Sidebar active item */
+.desk-sidebar .desk-sidebar-item.selected,
+.sidebar-item-container .item-anchor:hover {
+	border-radius: 8px;
+}
+
+.desk-sidebar .desk-sidebar-item.selected {
+	background-color: var(--rw-accent-light);
+	color: var(--rw-accent-dark);
+}
+
+/* Indicator pills get a crisper look */
+.indicator-pill {
+	border-radius: 6px;
+	font-weight: 600;
+	letter-spacing: 0.01em;
+}
+
+/* Login page branding */
+body.login-page,
+#page-login {
+	background: radial-gradient(1200px 600px at 10% -10%, #164e63 0%, #0f172a 55%) fixed;
+}
+
+#page-login .for-login,
+#page-login .for-signup,
+#page-login .for-forgot,
+#page-login .login-content.page-card {
+	border-radius: 14px;
+	box-shadow: 0 18px 50px rgba(2, 6, 23, 0.45);
+}
+
+#page-login .page-card-head h4,
+#page-login .login-content h4 {
+	color: var(--rw-slate);
+}
+
+/* Dark theme accents */
+[data-theme="dark"] {
+	--primary: #22d3ee;
+	--primary-color: #22d3ee;
+	--btn-primary: #0e7490;
+	--sidebar-select-color: #164e63;
+}
