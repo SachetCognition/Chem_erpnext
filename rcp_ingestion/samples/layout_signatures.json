@@ -1,0 +1,967 @@
+{
+  "wb1.xlsm": {
+    "lab_report_number": "ARSL3085333",
+    "sheets": [
+      {
+        "sheet": "Labeling",
+        "state": "visible",
+        "dims": "A1:EA1217",
+        "supplement_code": "L",
+        "supplement_name": "Labeling",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          30,
+          53,
+          170,
+          222,
+          267,
+          287,
+          300,
+          317,
+          346,
+          358,
+          400,
+          409,
+          435,
+          501,
+          520,
+          545,
+          556,
+          567,
+          577,
+          604,
+          611,
+          630,
+          640,
+          649,
+          656,
+          663,
+          670,
+          678,
+          695,
+          709,
+          720,
+          727,
+          734,
+          748,
+          757,
+          780,
+          789,
+          815,
+          944,
+          1036,
+          1136
+        ]
+      },
+      {
+        "sheet": "Online_Content",
+        "state": "hidden",
+        "dims": "A1:IV9893",
+        "supplement_code": "L",
+        "supplement_name": "Labeling / Online Content",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          120
+        ]
+      },
+      {
+        "sheet": "Weight",
+        "state": "visible",
+        "dims": "A1:EB645",
+        "supplement_code": "W",
+        "supplement_name": "Weight",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3085333",
+          "entry_date": "2026-04-04 06:54:38"
+        },
+        "header_rows": [
+          47,
+          112,
+          237
+        ]
+      },
+      {
+        "sheet": "Workmanship_Appearance",
+        "state": "visible",
+        "dims": "A1:EA3238",
+        "supplement_code": "WA",
+        "supplement_name": "Workmanship / Appearance",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          25,
+          46,
+          67,
+          93,
+          108,
+          130,
+          153,
+          169,
+          217,
+          230,
+          246,
+          259
+        ]
+      },
+      {
+        "sheet": "Dimensional_Stability",
+        "state": "visible",
+        "dims": "A1:EA1066",
+        "supplement_code": "DS",
+        "supplement_name": "Dimensional Stability",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3085333",
+          "entry_date": "2026-04-06 07:36:01"
+        },
+        "header_rows": [
+          47,
+          232,
+          417,
+          541,
+          670
+        ]
+      },
+      {
+        "sheet": "Colorfastness_Washing",
+        "state": "visible",
+        "dims": "A1:EA1566",
+        "supplement_code": "CW",
+        "supplement_name": "Colorfastness - Washing",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3085333",
+          "entry_date": "2026-04-06 07:34:57"
+        },
+        "header_rows": [
+          47
+        ]
+      },
+      {
+        "sheet": "Colorfastness_Performance",
+        "state": "visible",
+        "dims": "A1:EA2184",
+        "supplement_code": "CP",
+        "supplement_name": "Colorfastness - Performance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3085333",
+          "entry_date": "2026-04-08 11:14:46"
+        },
+        "header_rows": [
+          47,
+          1862
+        ]
+      },
+      {
+        "sheet": "Pilling",
+        "state": "visible",
+        "dims": "A1:EA871",
+        "supplement_code": "P",
+        "supplement_name": "Pilling / Snagging Resistance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3085333",
+          "entry_date": "2026-04-08 11:14:13"
+        },
+        "header_rows": [
+          47,
+          172,
+          327,
+          482,
+          607,
+          732
+        ]
+      },
+      {
+        "sheet": "Smoothness_Appearance",
+        "state": "visible",
+        "dims": "A1:EA941",
+        "supplement_code": "SA",
+        "supplement_name": "Smoothness Appearance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3085333",
+          "entry_date": "2026-04-08 11:13:42"
+        },
+        "header_rows": [
+          47,
+          172,
+          297,
+          422,
+          787
+        ]
+      }
+    ]
+  },
+  "wb2.xlsm": {
+    "lab_report_number": "ARSL3083546",
+    "sheets": [
+      {
+        "sheet": "Labeling",
+        "state": "visible",
+        "dims": "A1:EA1217",
+        "supplement_code": "L",
+        "supplement_name": "Labeling",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          30,
+          53,
+          170,
+          222,
+          267,
+          287,
+          300,
+          317,
+          346,
+          358,
+          400,
+          409,
+          435,
+          501,
+          520,
+          545,
+          556,
+          567,
+          577,
+          604,
+          611,
+          630,
+          640,
+          649,
+          656,
+          663,
+          670,
+          678,
+          695,
+          709,
+          720,
+          727,
+          734,
+          748,
+          757,
+          780,
+          789,
+          815,
+          944,
+          1036,
+          1136
+        ]
+      },
+      {
+        "sheet": "Online_Content",
+        "state": "hidden",
+        "dims": "A1:IV9893",
+        "supplement_code": "L",
+        "supplement_name": "Labeling / Online Content",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          120
+        ]
+      },
+      {
+        "sheet": "Thread_Count",
+        "state": "visible",
+        "dims": "A1:EA391",
+        "supplement_code": "TC",
+        "supplement_name": "Thread / Yarn Count",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": "2026-04-01 13:11:51"
+        },
+        "header_rows": [
+          47,
+          202
+        ]
+      },
+      {
+        "sheet": "Weight",
+        "state": "visible",
+        "dims": "A1:EB645",
+        "supplement_code": "W",
+        "supplement_name": "Weight",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": "2026-04-01 11:55:16"
+        },
+        "header_rows": [
+          47,
+          112,
+          237
+        ]
+      },
+      {
+        "sheet": "Weight (2)",
+        "state": "visible",
+        "dims": "A1:EB645",
+        "supplement_code": "W",
+        "supplement_name": "Weight",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": ""
+        },
+        "header_rows": [
+          47,
+          112,
+          237
+        ]
+      },
+      {
+        "sheet": "Workmanship_Appearance",
+        "state": "visible",
+        "dims": "A1:EA3238",
+        "supplement_code": "WA",
+        "supplement_name": "Workmanship / Appearance",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          25,
+          46,
+          67,
+          93,
+          108,
+          130,
+          153,
+          169,
+          217,
+          230,
+          246,
+          259
+        ]
+      },
+      {
+        "sheet": "Dimensional_Stability",
+        "state": "visible",
+        "dims": "A1:EA1066",
+        "supplement_code": "DS",
+        "supplement_name": "Dimensional Stability",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": "2026-04-02 08:07:19"
+        },
+        "header_rows": [
+          47,
+          232,
+          417,
+          541,
+          670
+        ]
+      },
+      {
+        "sheet": "Strength_Performance",
+        "state": "visible",
+        "dims": "A1:EA1536",
+        "supplement_code": "SP",
+        "supplement_name": "Strength Performance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": "2026-04-01 09:00:00"
+        },
+        "header_rows": [
+          47,
+          352,
+          657,
+          812,
+          1117
+        ]
+      },
+      {
+        "sheet": "Colorfastness_Washing",
+        "state": "visible",
+        "dims": "A1:EA1566",
+        "supplement_code": "CW",
+        "supplement_name": "Colorfastness - Washing",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": "2026-04-02 08:11:49"
+        },
+        "header_rows": [
+          47
+        ]
+      },
+      {
+        "sheet": "Pilling",
+        "state": "visible",
+        "dims": "A1:EA871",
+        "supplement_code": "P",
+        "supplement_name": "Pilling / Snagging Resistance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": "2026-04-02 12:28:26"
+        },
+        "header_rows": [
+          47,
+          172,
+          327,
+          482,
+          607,
+          732
+        ]
+      },
+      {
+        "sheet": "Measurement_MWJ",
+        "state": "visible",
+        "dims": "A1:EA6113",
+        "supplement_code": "M",
+        "supplement_name": "Measurement - Men's",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3083546",
+          "entry_date": "2026-03-28 07:24:57"
+        },
+        "header_rows": [
+          39,
+          90,
+          141,
+          192,
+          243,
+          294,
+          345,
+          396,
+          447,
+          498,
+          552,
+          603,
+          654,
+          705,
+          756,
+          807,
+          858,
+          909,
+          960,
+          1011,
+          1065,
+          1126,
+          1187,
+          1248,
+          1309,
+          1370,
+          1431,
+          1492,
+          1553,
+          1614,
+          1678,
+          1729,
+          1780,
+          1831,
+          1882,
+          1933,
+          1984,
+          2035,
+          2086,
+          2137,
+          2191,
+          2242,
+          2293,
+          2344,
+          2395,
+          2446,
+          2497,
+          2548,
+          2599,
+          2650,
+          2704,
+          2755,
+          2806,
+          2857,
+          2908,
+          2959,
+          3010,
+          3061,
+          3112,
+          3163,
+          3217,
+          3268,
+          3319,
+          3370,
+          3421,
+          3472,
+          3523,
+          3574,
+          3625,
+          3676,
+          3780,
+          3841,
+          3902,
+          3963,
+          4024,
+          4085,
+          4146,
+          4207,
+          4268,
+          4329,
+          4394,
+          4445,
+          4496,
+          4547,
+          4598,
+          4649,
+          4700,
+          4751,
+          4802,
+          4853
+        ]
+      }
+    ]
+  },
+  "wb3.xlsm": {
+    "lab_report_number": "ARSL3087476",
+    "sheets": [
+      {
+        "sheet": "Labeling",
+        "state": "visible",
+        "dims": "A1:EA1217",
+        "supplement_code": "L",
+        "supplement_name": "Labeling",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          30,
+          53,
+          170,
+          222,
+          267,
+          287,
+          300,
+          317,
+          346,
+          358,
+          400,
+          409,
+          435,
+          501,
+          520,
+          545,
+          556,
+          567,
+          577,
+          604,
+          611,
+          630,
+          640,
+          649,
+          656,
+          663,
+          670,
+          678,
+          695,
+          709,
+          720,
+          727,
+          734,
+          748,
+          757,
+          780,
+          789,
+          815,
+          944,
+          1036,
+          1136
+        ]
+      },
+      {
+        "sheet": "Online_Content",
+        "state": "hidden",
+        "dims": "A1:IV9893",
+        "supplement_code": "L",
+        "supplement_name": "Labeling / Online Content",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          120
+        ]
+      },
+      {
+        "sheet": "Fiber_Content",
+        "state": "visible",
+        "dims": "A1:EA482",
+        "supplement_code": "FC",
+        "supplement_name": "Fiber Content",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-09 10:12:09"
+        },
+        "header_rows": [
+          47
+        ]
+      },
+      {
+        "sheet": "Formaldehyde",
+        "state": "visible",
+        "dims": "A1:EA456",
+        "supplement_code": "F",
+        "supplement_name": "Formaldehyde/Silvadur",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-09 09:50:11"
+        },
+        "header_rows": [
+          47,
+          172,
+          297
+        ]
+      },
+      {
+        "sheet": "Weight",
+        "state": "visible",
+        "dims": "A1:EB645",
+        "supplement_code": "W",
+        "supplement_name": "Weight",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-10 13:29:07"
+        },
+        "header_rows": [
+          47,
+          112,
+          237
+        ]
+      },
+      {
+        "sheet": "Workmanship_Appearance",
+        "state": "visible",
+        "dims": "A1:EA3238",
+        "supplement_code": "WA",
+        "supplement_name": "Workmanship / Appearance",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "",
+          "entry_date": ""
+        },
+        "header_rows": [
+          25,
+          46,
+          67,
+          93,
+          108,
+          130,
+          153,
+          169,
+          217,
+          230,
+          246,
+          259
+        ]
+      },
+      {
+        "sheet": "Dimensional_Stability",
+        "state": "hidden",
+        "dims": "A1:EA1066",
+        "supplement_code": "DS",
+        "supplement_name": "Dimensional Stability",
+        "anchors": {
+          "supplement_rating": "",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-10 13:51:15"
+        },
+        "header_rows": [
+          47,
+          232,
+          417,
+          541,
+          670
+        ]
+      },
+      {
+        "sheet": "Strength_Performance",
+        "state": "visible",
+        "dims": "A1:EA1536",
+        "supplement_code": "SP",
+        "supplement_name": "Strength Performance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-09 18:44:50"
+        },
+        "header_rows": [
+          47,
+          352,
+          657,
+          812,
+          1117
+        ]
+      },
+      {
+        "sheet": "Flammability",
+        "state": "visible",
+        "dims": "A1:EA4525",
+        "supplement_code": "FL",
+        "supplement_name": "Flammability",
+        "anchors": {
+          "supplement_rating": "0",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-08 17:13:00"
+        },
+        "header_rows": [
+          2241,
+          2275,
+          2309,
+          2343,
+          2377,
+          2419,
+          2461,
+          2503,
+          2545,
+          2587,
+          2619,
+          2671,
+          2723,
+          2775,
+          2827,
+          2879,
+          2931,
+          2983,
+          3035,
+          3087
+        ]
+      },
+      {
+        "sheet": "Colorfastness_Washing",
+        "state": "visible",
+        "dims": "A1:EA1566",
+        "supplement_code": "CW",
+        "supplement_name": "Colorfastness - Washing",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-10 13:51:49"
+        },
+        "header_rows": [
+          47
+        ]
+      },
+      {
+        "sheet": "Colorfastness_Performance",
+        "state": "visible",
+        "dims": "A1:EA2184",
+        "supplement_code": "CP",
+        "supplement_name": "Colorfastness - Performance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-13 09:38:39"
+        },
+        "header_rows": [
+          47,
+          1862
+        ]
+      },
+      {
+        "sheet": "Color_Approval",
+        "state": "visible",
+        "dims": "A1:EA610",
+        "supplement_code": "CA",
+        "supplement_name": "Color Approval",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-13 09:39:56"
+        },
+        "header_rows": [
+          49,
+          503,
+          509,
+          518
+        ]
+      },
+      {
+        "sheet": "Pilling",
+        "state": "visible",
+        "dims": "A1:EA871",
+        "supplement_code": "P",
+        "supplement_name": "Pilling / Snagging Resistance",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-13 09:38:29"
+        },
+        "header_rows": [
+          47,
+          172,
+          327,
+          482,
+          607,
+          732
+        ]
+      },
+      {
+        "sheet": "Measurement_BG",
+        "state": "visible",
+        "dims": "A1:EA5121",
+        "supplement_code": "M",
+        "supplement_name": "Measurement - Boy/Girl",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-09 06:03:16"
+        },
+        "header_rows": [
+          39,
+          90,
+          141,
+          192,
+          243,
+          294,
+          345,
+          396,
+          447,
+          498,
+          552,
+          603,
+          654,
+          705,
+          756,
+          807,
+          858,
+          909,
+          960,
+          1011,
+          1065,
+          1116,
+          1167,
+          1218,
+          1269,
+          1320,
+          1371,
+          1422,
+          1473,
+          1524,
+          1578,
+          1629,
+          1680,
+          1731,
+          1782,
+          1833,
+          1884,
+          1935,
+          1986,
+          2037,
+          2091,
+          2142,
+          2193,
+          2244,
+          2295,
+          2346,
+          2397,
+          2448,
+          2499,
+          2550,
+          2604,
+          2655,
+          2706,
+          2757,
+          2808,
+          2859,
+          2910,
+          2961,
+          3012,
+          3063,
+          3117,
+          3168,
+          3219,
+          3270,
+          3321,
+          3372,
+          3423,
+          3474,
+          3525,
+          3576,
+          3777,
+          3828,
+          3879,
+          3930,
+          3981,
+          4032,
+          4083,
+          4134,
+          4185,
+          4236
+        ]
+      },
+      {
+        "sheet": "Childrens_Construction_4-20",
+        "state": "visible",
+        "dims": "A1:EA378",
+        "supplement_code": "",
+        "supplement_name": "Childrens Construction 4-",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-09 10:02:21"
+        },
+        "header_rows": [
+          102
+        ]
+      },
+      {
+        "sheet": "Childrens_Safety_4-20",
+        "state": "visible",
+        "dims": "A1:EA309",
+        "supplement_code": "",
+        "supplement_name": "Childrens Safety 4-",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": "2026-04-09 10:02:21"
+        },
+        "header_rows": [
+          102
+        ]
+      },
+      {
+        "sheet": "RSHC_4-20",
+        "state": "visible",
+        "dims": "A1:EA318",
+        "supplement_code": "RC",
+        "supplement_name": "RSHC - Adult Acc / Prop 65",
+        "anchors": {
+          "supplement_rating": "PASS",
+          "lab_report_no": "ARSL3087476",
+          "entry_date": ""
+        },
+        "header_rows": [
+          40
+        ]
+      }
+    ]
+  }
+}
