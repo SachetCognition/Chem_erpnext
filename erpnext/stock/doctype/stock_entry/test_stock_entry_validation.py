@@ -2,6 +2,7 @@
 # License: GNU General Public License v3. See license.txt
 
 import frappe
+from frappe.tests import change_settings
 
 from erpnext.stock.doctype.item.test_item import make_item
 from erpnext.stock.doctype.stock_entry.stock_entry_utils import make_stock_entry
@@ -92,6 +93,7 @@ class TestStockEntryValidation(ERPNextTestSuite):
 		se.posting_date = "not-a-date"
 		self.assertRaises(Exception, se.save)
 
+	@change_settings("Stock Settings", {"allow_negative_stock": 0})
 	def test_issue_more_than_available_is_rejected(self):
 		item = make_item("_Test NFR Overdraw Item", {"is_stock_item": 1})
 		make_stock_entry(
